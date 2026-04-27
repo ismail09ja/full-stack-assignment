@@ -1,0 +1,11 @@
+{% extends "exams/base.html" %}
+
+{% block content %}
+<h2>Fill Exam Form</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn">Submit Form</button>
+    <a href="{% url 'dashboard' %}" style="margin-left: 10px;">Back to Dashboard</a>
+</form>
+{% endblock %}
